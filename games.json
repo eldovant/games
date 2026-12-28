@@ -1,0 +1,57 @@
+{
+  "groups": [
+    {
+      "id": "browser",
+      "it": "Browser game",
+      "en": "Browser games"
+    },
+    {
+      "id": "download",
+      "it": "Giochi da scaricare",
+      "en": "Downloadable games"
+    },
+    {
+      "id": "platform",
+      "it": "Giochi su altre piattaforme",
+      "en": "Games on other platforms"
+    }
+  ],
+  "games": [
+    {
+      "title": "DIVIDE",
+      "group": "browser",
+      "status": "released",
+      "featured": true,
+      "link": "divide/",
+      "wide": "divide/cover/wide.webp",
+      "tall": "divide/cover/tall.webp",
+      "world": "divide/cover/world.js",
+      "sky": [
+        "#5a1c06",
+        "#1c1060"
+      ],
+      "it": {
+        "line": "Ogni giorno una domanda sciocca divide in due un pianeta di porcellana.",
+        "about": "Scegli la tua metà e combatti per lei su un'isola di esagoni: premi una casella per mandare le truppe, isola la terra nemica, prendi le casse che cadono dal cielo. Gli avversari sono guidati dal computer. In sei lingue, senza pubblicità.",
+        "facts": {
+          "Come si gioca": "Da solo, contro il computer",
+          "Partite online": "Non ancora attive",
+          "Una partita": "Da uno a tre minuti e mezzo",
+          "Dove": "Telefono, tablet, computer"
+        },
+        "hint": "Tieni premuto sul pianeta per spaccarlo. Trascina per girarlo."
+      },
+      "en": {
+        "line": "Every day one silly question splits a porcelain planet in two.",
+        "about": "Choose your half and fight for it on a hexagonal island: press a tile to send your troops, cut off enemy land, grab the crates that fall from the sky. Every opponent is controlled by the computer. In six languages, with no ads.",
+        "facts": {
+          "How you play": "Alone, against the computer",
+          "Online matches": "Not active yet",
+          "One match": "One to three and a half minutes",
+          "Where": "Phone, tablet, computer"
+        },
+        "hint": "Press and hold the planet to split it. Drag to turn it."
+      }
+    }
+  ]
+}
